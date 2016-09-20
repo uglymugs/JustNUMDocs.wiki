@@ -1,0 +1,7 @@
+[[https://github.com/uglymugs/JustNUMDOCS/blob/master/wireframes/Cases%20view.png|alt=Cases view]]
+[[https://github.com/uglymugs/JustNUMDOCS/blob/master/wireframes/Cover_Sheet_View(ADD_CASE).png|alt=Cover sheet view]]
+[[https://github.com/uglymugs/JustNUMDOCS/blob/master/wireframes/Cover_Sheet_View(with history).png|alt=Cover sheet view]]
+[[https://github.com/uglymugs/JustNUMDOCS/blob/master/wireframes/case_task_view.png|alt=Case task view]]
+[[https://github.com/uglymugs/JustNUMDOCS/blob/master/wireframes/home%20view.png|alt=Home view]]
+[[https://github.com/uglymugs/JustNUMDOCS/blob/master/wireframes/modal%20view%20%2B%20Add%20task.png|alt=Modal view]]
+[[https://github.com/uglymugs/JustNUMDOCS/blob/master/wireframes/modal_add_case.png|alt=Modal view]]
